@@ -1,0 +1,8 @@
+# requirements.txt
+# Simulation-based version — runs on any Python 3.10+
+# No external libraries required for basic demo.
+# If you want to extend this with real FHE libraries, install below (requires Python ≤3.11):
+
+# concrete-numpy==0.11.1
+# concrete-python==0.11.1
+numpy
